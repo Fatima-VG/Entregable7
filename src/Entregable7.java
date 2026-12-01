@@ -8,5 +8,7 @@
  * @author fatimavargas
  */
 public class Entregable7 {
-    
+    public static void main(String[] args) {
+        System.out.println("Avance en rama-entregable7");
+    }
 }
